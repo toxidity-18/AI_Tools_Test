@@ -1,0 +1,8 @@
+numpy
+pandas
+scklearn
+matplotlib
+tensorflow
+spacy 
+pillow  
+streamlit
